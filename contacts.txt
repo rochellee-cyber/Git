@@ -1,1 +1,2 @@
 Телефон: +7 (999) 000-00-00
+Email: info@example.com
